@@ -81,8 +81,8 @@ export default function Home() {
           <div className="shell">
             <h2 id="project-title">Dos entornos. Un primer vistazo.</h2>
             <div className="project-uses">
-              <div><h3>Rescate</h3><p>Exploración preliminar de escombros y espacios reducidos.</p></div>
-              <div><h3>Seguridad minera</h3><p>Apoyo a la inspección de zonas antes del ingreso del personal.</p></div>
+              <div><div className="use-image"><img className="use-scene" src="/media/rescate-escenario.webp" alt="Representación de un espacio reducido entre escombros" loading="lazy" /><img className="use-robot" src="/media/ukucha-hero.webp" alt="" loading="lazy" /></div><h3>Rescate</h3><p>Exploración preliminar de escombros y espacios reducidos.</p></div>
+              <div><div className="use-image"><img className="use-scene" src="/media/mineria-escenario.webp" alt="Representación de un túnel minero" loading="lazy" /><img className="use-robot" src="/media/ukucha-hero.webp" alt="" loading="lazy" /></div><h3>Seguridad minera</h3><p>Apoyo a la inspección de zonas antes del ingreso del personal.</p></div>
             </div>
           </div>
         </section>
@@ -97,7 +97,7 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <footer className="shell site-footer flex flex-wrap items-center justify-between gap-3"><a href="#inicio">UKUCHA</a><span>Proyecto en fase de prototipo y validación</span></footer>
+      <footer className="shell site-footer flex flex-wrap items-center justify-between gap-3"><a className="brand" href="#inicio"><img src="/media/ukucha-logo.svg" width="30" height="30" alt="" />UKUCHA</a></footer>
       <Motion />
     </>
   );

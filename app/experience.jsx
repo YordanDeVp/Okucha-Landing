@@ -65,7 +65,6 @@ export function ContactForm() {
         </div>
         <label htmlFor="demo-details">¿Dónde te gustaría probarlo?<textarea id="demo-details" name="details" rows={4} maxLength={1000} required /></label>
         <button className="button contact-submit" type="submit">Preparar solicitud de demo <span aria-hidden="true">→</span></button>
-        <p className="contact-hint">Podrás copiarla y enviarla por Instagram.</p>
       </form>
       {feedback && <p className="contact-feedback" role="status">{feedback}</p>}
       {message && <button className="text-link contact-edit" type="button" onClick={() => {
@@ -107,7 +106,7 @@ export function Film() {
 export function SearchDemo() {
   return (
     <figure className="search-demo">
-      <VideoPresentation source="/media/ukucha-search-demo.mp4" poster="/media/ukucha-search-poster.webp"
+      <VideoPresentation source="/media/busqueda-realista.mp4" poster="/media/busqueda-realista-poster.webp"
         label="Simulación de una búsqueda con la cámara frontal y un aviso de posible presencia humana" buttonText="Ver simulación" muted />
       <figcaption>Demostración conceptual. La detección de personas está pendiente de validación.</figcaption>
     </figure>
@@ -120,8 +119,8 @@ export function Motion() {
     const motion = gsap.matchMedia();
 
     motion.add('(min-width: 850px) and (prefers-reduced-motion: no-preference)', () => {
-      gsap.fromTo('.detail-window img', { xPercent: 5 }, {
-        xPercent: -5, ease: 'none',
+      gsap.fromTo('.detail-window img', { yPercent: 2 }, {
+        yPercent: -2, ease: 'none',
         scrollTrigger: { trigger: '.design', start: 'top bottom', end: 'bottom top', scrub: true },
       });
     });
