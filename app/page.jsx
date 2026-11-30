@@ -92,7 +92,7 @@ export default function Home() {
               <h2 id="contact-title">Contáctanos.</h2>
               <p>Cuéntanos dónde te gustaría probar UKUCHA y conversemos sobre una demostración del prototipo.</p>
               <a className="text-link" href="https://www.instagram.com/hamutaytech/">@hamutaytech en Instagram <span aria-hidden="true">↗</span></a>
-              <div className="contact-demo"><a className="button contact-submit" href="#busqueda">Probar Demo <span aria-hidden="true">↗</span></a></div>
+              <div className="contact-demo"><a className="button contact-submit" href="/demo">Probar Demo <span aria-hidden="true">↗</span></a></div>
             </div>
             <ContactForm />
           </div>
